@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "<string>", line 7, in <module>
+  File "C:\Users\THARUN TEJ\OneDrive\Desktop\hackathon\.venv\Lib\site-packages\celery\result.py", line 251, in get
+    return self.backend.wait_for_pending(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\THARUN TEJ\OneDrive\Desktop\hackathon\.venv\Lib\site-packages\celery\backends\asynchronous.py", line 223, in wait_for_pending
+    return result.maybe_throw(callback=callback, propagate=propagate)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\THARUN TEJ\OneDrive\Desktop\hackathon\.venv\Lib\site-packages\celery\result.py", line 365, in maybe_throw
+    self.throw(value, self._to_remote_traceback(tb))
+  File "C:\Users\THARUN TEJ\OneDrive\Desktop\hackathon\.venv\Lib\site-packages\celery\result.py", line 358, in throw
+    self.on_ready.throw(*args, **kwargs)
+  File "C:\Users\THARUN TEJ\OneDrive\Desktop\hackathon\.venv\Lib\site-packages\vine\promises.py", line 235, in throw
+    reraise(type(exc), exc, tb)
+  File "C:\Users\THARUN TEJ\OneDrive\Desktop\hackathon\.venv\Lib\site-packages\vine\utils.py", line 27, in reraise
+    raise value
+langgraph.channels.base.InvalidUpdateError: Invalid state update, expected dict with one or more of ['case_id', 'raw_text', 'primary_issue', 'sections_of_law', 'precedent_analysis', 'final_judgment', 'status'], got {'primary_issue': "The case revolves around a criminal offense, specifically murder, and the application of relevant laws to determine the accused's guilt. The accused is charged under Section 302 of the Indian Penal Code (IPC) for allegedly committing the crime. The court must analyze the evidence and apply the law to reach a verdict.", 'sections_of_law': [{'act': 'IPC', 'section': '302', 'how_applied': "The section is applied as the accused is charged with murder, and the prosecution must prove the accused's intent and involvement in the crime beyond a reasonable doubt."}], 'precedent_analysis': [{'case_name': 'Not provided in the given text', 'how_applied': 'No specific case is mentioned, but the court may consider relevant precedents to guide its decision-making process in similar murder cases.'}], 'final_judgment': 'Convicted', 'ai_confidence_score': 90, 'status': 'completed'}
